@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PowerGym - Services</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <header>
+        <h1>PowerGym</h1>
+        <p>Everything you need for your transformation</p>
+        <button type="button" id="theme-btn" data-mode="dark">Light Mode</button>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="services.html" class="active">Services</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Our Professional Services</h2>
+            <p>We provide everything you need to achieve your fitness goals and transform your body safely.</p>
+
+            <input type="text" id="search-input" class="search-box" placeholder="Search services (Esc to clear)...">
+            <p class="search-status"></p>
+
+            <div class="cards-container">
+                <div class="card">
+                    <div>
+                        <h3>Personal Training</h3>
+                        <p>Get one-on-one sessions with certified professional trainers to guide you safely and effectively.</p>
+                    </div>
+                    <button type="button" class="save-btn" data-name="Personal Training">Save Service</button>
+                </div>
+
+                <div class="card">
+                    <div>
+                        <h3>Modern Equipment</h3>
+                        <p>State-of-the-art machines and gear for all muscle groups, regularly maintained and sanitized.</p>
+                    </div>
+                    <button type="button" class="save-btn" data-name="Modern Equipment">Save Service</button>
+                </div>
+
+                <div class="card">
+                    <div>
+                        <h3>Nutrition Plans</h3>
+                        <p>Customized meal and diet plans tailored specifically to your goals, whether bulking or cutting.</p>
+                    </div>
+                    <button type="button" class="save-btn" data-name="Nutrition Plans">Save Service</button>
+                </div>
+            </div>
+
+            <div class="saved-box">
+                <h3>Saved Services (<span id="saved-count">0</span>)</h3>
+                <div id="saved-container"></div>
+            </div>
+
+            <template id="saved-template">
+                <div class="saved-row">
+                    <span class="saved-title"></span>
+                    <button type="button" class="remove-btn">Remove</button>
+                </div>
+            </template>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 PowerGym. All rights reserved.</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
